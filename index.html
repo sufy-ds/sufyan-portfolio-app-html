@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sufyan Hussain | BI Developer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #0f172a;
+      color: #fff;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      color: #38bdf8;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.8;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #020617;
+      padding: 10px;
+    }
+
+    nav a {
+      color: #38bdf8;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #fff;
+    }
+
+    section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #38bdf8;
+      border-bottom: 2px solid #38bdf8;
+      display: inline-block;
+      margin-bottom: 20px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      margin: 15px 0;
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .skills span {
+      display: inline-block;
+      background: #38bdf8;
+      color: #000;
+      padding: 8px 12px;
+      margin: 5px;
+      border-radius: 5px;
+      font-size: 0.9rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+      font-size: 0.9rem;
+    }
+
+    button {
+      background: #38bdf8;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background: #0ea5e9;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Sufyan Hussain</h1>
+  <p>BI Developer | BS IT - Virtual University Karachi</p>
+  <button onclick="showMessage()">Contact Me</button>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+</nav>
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="card">
+    <p>
+      I am a passionate Business Intelligence (BI) Developer with a BS in IT 
+      from Virtual University Karachi. I specialize in transforming data into 
+      actionable insights using modern BI tools and technologies.
+    </p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="card skills">
+    <span>Power BI</span>
+    <span>SQL</span>
+    <span>Excel</span>
+    <span>Python</span>
+    <span>Data Visualization</span>
+    <span>ETL</span>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="card">
+    <h3>Sales Dashboard</h3>
+    <p>Interactive Power BI dashboard analyzing sales trends and KPIs.</p>
+  </div>
+
+  <div class="card">
+    <h3>Customer Insights</h3>
+    <p>Data analysis project identifying customer behavior patterns.</p>
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2026 Sufyan Hussain | BI Developer</p>
+</footer>
+
+<script>
+  function showMessage() {
+    alert("Email: sufyan@email.com");
+  }
+</script>
+
+</body>
+</html>
